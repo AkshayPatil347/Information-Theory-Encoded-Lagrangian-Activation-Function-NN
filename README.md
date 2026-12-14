@@ -1,1 +1,9 @@
 # Information-Theory-Encoded-Lagrangian-Activation-Function-NN
+
+This Code is the implementation of the research discussed in below preprint, along with few more modern training strategies (novel in context of Lagrangian NN) and functional forms to obtain Lagrangian Activation function ...
+
+Information Theory Encoded Lagrangian Activation Functions in Lagrangian NN as an alternative to Feedforward NN
+November 2025
+DOI: 10.13140/RG.2.2.22497.36968
+
+https://www.researchgate.net/publication/397471980_Information_Theory_Encoded_Lagrangian_Activation_Functions_in_Lagrangian_NN_as_an_alternative_to_Feedforward_NN?_sg%5B0%5D=gsZXi_Ft38HscCF-f44sR2jdRzcBRXkR3IqPH-kXAL3oZN4ojitx17JCHVm0vD0wHZ69Vy8jR77dYXqQh1mFPzoJLF2Uf0_PZeNcHRQh.kY91kWpBTGz0Of4lomF3UhCXM956-VsRu5RhgEopHq_m8qLkiNJWD-zLHvg79PiiU_qBK18eZgRIRAJBdi2_2Q&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHJvZmlsZSIsInByZXZpb3VzUGFnZSI6InByb2ZpbGUiLCJwb3NpdGlvbiI6InBhZ2VDb250ZW50Iiwic3ViUGFnZSI6InJlc2VhcmNoIn19
