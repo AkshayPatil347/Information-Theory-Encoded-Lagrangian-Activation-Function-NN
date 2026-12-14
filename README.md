@@ -1,0 +1,1 @@
+# Information-Theory-Encoded-Lagrangian-Activation-Function-NN
